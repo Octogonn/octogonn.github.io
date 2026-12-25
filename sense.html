@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SENSE case study · Octavio Russo</title>
+<meta name="description" content="Case study: the incident API, schemas and live alert stream Octavio Russo built for SENSE, a six-person student project.">
+<meta property="og:title" content="SENSE case study · Octavio Russo">
+<meta property="og:description" content="Case study: the incident API, schemas and live alert stream Octavio Russo built for SENSE, a six-person student project.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://octogonn.github.io/sense.html">
+<meta property="og:site_name" content="Octavio Russo">
+<meta property="og:image" content="https://octogonn.github.io/social-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Octavio Russo: Software Engineering, AI Systems, Cybersecurity">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://octogonn.github.io/sense.html">
+<meta name="theme-color" content="#12100e">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="index.html">Octavio Russo</a>
+  <button class="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav aria-label="Main"><ul id="links"><li><a href="index.html#work" aria-current="page">Work</a></li><li><a href="index.html#about">About</a></li><li><a href="index.html#experience">Experience</a></li><li><a href="index.html#contact">Contact</a></li><li><a class="res" href="Octavio_Russo_Resume.pdf">Résumé</a></li></ul></nav>
+</div><span class="progress" aria-hidden="true"></span></header>
+<main id="main">
+<header class="title-card"><div class="wrap"><p class="kicker">Team project · February – April 2026</p><h1 class="title-in">SENSE</h1>
+<p class="lede">Weapon detection in video with live alerts. I built the first version of the service that receives incidents and streams them out.</p>
+<div class="row"><span class="status">Backend developer · team of six</span><span class="status">FastAPI · Pydantic · SSE</span></div></div></header><div class="wrap case"><nav aria-label="Chapters"><ul class="toc"><li><a href="#overview">Overview</a></li><li><a href="#architecture">Architecture</a></li><li><a href="#contributions">Contributions</a></li><li><a href="#challenges">Challenges</a></li><li><a href="#links">Repository</a></li></ul></nav><div><section class="scene reveal" id="overview"><p class="kicker">01 · Overview</p><h2>Project overview</h2><p>SENSE watches video for weapons, turns serious detections into incidents and pushes alerts to a dashboard. A six-person student team built it between February and April 2026. I worked on the service layer in the first weeks; the team extended and completed the project.</p></section><section class="scene reveal" id="architecture"><p class="kicker">02 · Architecture</p><h2>System architecture</h2><p>Select a stage. Copper marks my work.</p><div style="margin-top:28px"><ol class="flow" data-pick="stage-out"><li><button class="node" aria-pressed="false" data-title="Camera" data-text="Video frames enter the system. Built by teammates.">Camera</button></li><li><button class="node" aria-pressed="false" data-title="YOLO detector" data-text="An object-detection model looks for weapons in each frame. Built by teammates.">YOLO detector</button></li><li><button class="node" aria-pressed="false" data-title="Risk engine" data-text="Decides which detections are serious enough to become incidents. Built by teammates.">Risk engine</button></li><li><button class="node mine" aria-pressed="true" data-title="Incident API" data-text="The FastAPI service that creates, lists, retrieves and updates incidents. I wrote the first version and its Pydantic schemas.">Incident API<span class="sr"> (my work)</span></button></li><li><button class="node mine" aria-pressed="false" data-title="Alert stream" data-text="A Server-Sent Events endpoint that pushes new and updated incidents to the dashboard. I wrote it.">Alert stream<span class="sr"> (my work)</span></button></li><li><button class="node" aria-pressed="false" data-title="Dashboard" data-text="The React interface operators watch. Built by teammates.">Dashboard</button></li></ol></div><div class="legend"><span><i class="mine"></i>Parts I wrote the first version of</span><span><i></i>Built by teammates</span></div><div class="readout" id="stage-out" aria-live="polite"><b>Incident API</b><p>The FastAPI service that creates, lists, retrieves and updates incidents. I wrote the first version and its Pydantic schemas.</p></div><p>The incident API exposes create, list, retrieve and update. Pydantic schemas reject a request with a missing field or an invalid status or risk level before it reaches the logic. Alerts travel one way, so they use Server-Sent Events: a normal HTTP connection that the browser reopens by itself.</p></section><section class="scene reveal" id="contributions"><p class="kicker">03 · Contributions</p><h2>My contributions</h2><table><thead><tr><th>Contribution</th><th>Commit</th></tr></thead><tbody><tr><td>First image upload endpoint and health check; checks the declared MIME type (JPEG and PNG only), not file contents</td><td><a href="https://github.com/jasonnugget/Sense/commit/0a071b8"><code>0a071b8</code></a></td></tr><tr><td>Incident schema with first list, retrieve and create endpoints</td><td><a href="https://github.com/jasonnugget/Sense/commit/a7c0f77"><code>a7c0f77</code></a></td></tr><tr><td>Update endpoint and status schema</td><td><a href="https://github.com/jasonnugget/Sense/commit/3b5144f"><code>3b5144f</code></a></td></tr><tr><td>Server-Sent Events endpoint and alert queue</td><td><a href="https://github.com/jasonnugget/Sense/commit/b027e92"><code>b027e92</code></a></td></tr></tbody></table><p class="note">Teammates later moved storage to PostgreSQL and extended this code.</p></section><section class="scene reveal" id="challenges"><p class="kicker">04 · Challenges</p><h2>Technical challenges and lessons</h2><h3 class="sub">Multi-client alert delivery</h3><p>All connected dashboards read from one shared list, and reading an alert removes it. An isolated two-client test, run by an AI assistant (Claude) while reviewing the code, sent six alerts: one client received all six and the other none. I have not yet reproduced it myself or tested it in the full application, and it is not fixed.</p><div class="sim"><div class="tabs" role="group" aria-label="Choose a behaviour">
+<button class="tab" data-mode="shared" aria-pressed="true">Observed behaviour</button><button class="tab" data-mode="each" aria-pressed="false">Proposed design (not implemented)</button></div>
+<div class="clients"><div class="client"><b>Dashboard A</b><div class="chips"></div></div><div class="client"><b>Dashboard B</b><div class="chips"></div></div></div>
+<div class="row"><button class="btn solid" data-send style="cursor:pointer">Send alert</button><button class="btn" data-reset style="cursor:pointer;background:none">Reset</button></div>
+<p role="status" class="note">Current behaviour selected. Send an alert.</p>
+<p class="note">Illustration of the behaviour, not the running application.</p></div><p>A proposed fix, not implemented: give each connection its own queue, copy every event into all of them, remove a queue when its client disconnects, limit its size and make the handoff from the camera thread thread-safe.</p><h3 class="sub">Design takeaways</h3><ul class="ticks"><li>Something that works with one client can still be wrong with two.</li><li>Shared, mutable state in a stream needs a clear owner.</li><li>The upload check reads the declared MIME type only. Inspecting file contents would be the next hardening step.</li></ul></section><section class="scene reveal" id="links"><p class="kicker">05 · Repository</p><h2>Repository and status</h2><p>The team’s code is public in a teammate’s repository.</p><div class="row" style="margin-top:22px"><a class="btn solid" href="https://github.com/jasonnugget/Sense">SENSE on GitHub</a></div></section></div></div>
+<section class="contact" id="contact"><div class="wrap">
+  <p class="kicker">Summer 2027 internships · Willing to relocate · Florida and remote welcome</p>
+  <h2>Get in <em>touch.</em></h2>
+  <div class="row"><a class="btn solid" href="mailto:oc866988@ucf.edu">Email me</a><a class="btn" href="https://www.linkedin.com/in/octavio-r/">LinkedIn</a><a class="btn" href="https://github.com/Octogonn">GitHub</a><a class="btn" href="Octavio_Russo_Resume.pdf">Résumé (PDF)</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Octavio Russo</span><span>Orlando, Florida</span></div></footer>
+<script src="main.js"></script>
+</body>
+</html>

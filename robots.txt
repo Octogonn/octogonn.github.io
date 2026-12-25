@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://octogonn.github.io/sitemap.xml

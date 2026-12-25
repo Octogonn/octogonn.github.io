@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BernardOS · Octavio Russo</title>
+<meta name="description" content="Case study: BernardOS, a local-first personal AI operating system created by Octavio Russo, actively in development.">
+<meta property="og:title" content="BernardOS · Octavio Russo">
+<meta property="og:description" content="Case study: BernardOS, a local-first personal AI operating system created by Octavio Russo, actively in development.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://octogonn.github.io/bernardos.html">
+<meta property="og:site_name" content="Octavio Russo">
+<meta property="og:image" content="https://octogonn.github.io/social-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Octavio Russo: Software Engineering, AI Systems, Cybersecurity">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://octogonn.github.io/bernardos.html">
+<meta name="theme-color" content="#12100e">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="index.html">Octavio Russo</a>
+  <button class="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav aria-label="Main"><ul id="links"><li><a href="index.html#work" aria-current="page">Work</a></li><li><a href="index.html#about">About</a></li><li><a href="index.html#experience">Experience</a></li><li><a href="index.html#contact">Contact</a></li><li><a class="res" href="Octavio_Russo_Resume.pdf">Résumé</a></li></ul></nav>
+</div><span class="progress" aria-hidden="true"></span></header>
+<main id="main">
+<header class="title-card"><div class="wrap"><p class="kicker">Flagship project · December 2026 – present</p><h1 class="title-in">Bernard<em>OS</em></h1>
+<p class="lede">A local-first personal AI operating system, designed around persistent memory, specialized assistants and coordinated workflows.</p>
+<div class="row"><span class="status design">Actively in development</span><span class="status">Creator and engineering lead</span></div></div></header><div class="wrap case"><nav aria-label="Chapters"><ul class="toc"><li><a href="#overview">Overview</a></li><li><a href="#architecture">Architecture</a></li><li><a href="#role">My role</a></li><li><a href="#status">Status</a></li></ul></nav><div><section class="scene reveal" id="overview"><p class="kicker">01 · Overview</p><h2>Project overview</h2><p>Most AI tools forget what you were doing, treat every task the same way and keep your context somewhere else. BernardOS is designed to keep context over time, divide work between specialized assistants and run from my own machine.</p><p>It is an application-level AI orchestration platform, not a kernel-level operating system.</p></section><section class="scene reveal" id="architecture"><p class="kicker">02 · Architecture</p><h2>Architecture and system design</h2><p>Select a layer to see its role.</p><div class="layers" data-pick="case-layer" role="group" aria-label="BernardOS design layers"><button class="layer" aria-pressed="false" data-title="Interface" data-text="The surface for asking, reviewing and approving. Demonstration to come.">Interface<span>where I work with it</span></button><button class="layer" aria-pressed="false" data-title="Specialized assistants" data-text="Separate assistants with their own responsibilities, so one prompt does not have to do everything.">Specialized assistants<span>focused roles</span></button><button class="layer" aria-pressed="false" data-title="Coordinated workflows" data-text="Work is broken into steps, handed between assistants and reviewed before it is accepted.">Coordinated workflows<span>multi-step work</span></button><button class="layer" aria-pressed="true" data-title="Persistent memory" data-text="What matters is kept between sessions and retrieved when it is relevant.">Persistent memory<span>context over time</span></button><button class="layer" aria-pressed="false" data-title="Local-first foundation" data-text="Designed to run from my own computer first, with data kept close.">Local-first foundation<span>my machine, my data</span></button></div><div class="readout" id="case-layer" aria-live="polite"><b>Persistent memory</b><p>What matters is kept between sessions and retrieved when it is relevant.</p></div><p class="note"><span class="status design">Design intent</span> A design diagram, not yet verified against the implementation.</p><h3 class="sub">From request to memory</h3><p>The intended loop. Select a step.</p><div style="margin-top:22px"><ol class="flow" data-pick="loop-out"><li><button class="node" aria-pressed="false" data-title="Request" data-text="I describe an objective.">Request</button></li><li><button class="node" aria-pressed="false" data-title="Plan" data-text="It is broken into steps with clear requirements.">Plan</button></li><li><button class="node" aria-pressed="false" data-title="Assign" data-text="Each step goes to the assistant suited to it.">Assign</button></li><li><button class="node" aria-pressed="true" data-title="Work" data-text="The assistant works with the context it needs from memory.">Work</button></li><li><button class="node" aria-pressed="false" data-title="Review" data-text="The result is checked against the requirements.">Review</button></li><li><button class="node" aria-pressed="false" data-title="Remember" data-text="What matters is kept for next time.">Remember</button></li></ol><div class="readout" id="loop-out" aria-live="polite"><b>Work</b><p>The assistant works with the context it needs from memory.</p></div></div><h3 class="sub">What memory is designed to do</h3><ul class="ticks"><li><b>Persistence:</b> keep useful context between sessions</li><li><b>Correction:</b> handle facts that change, and know which is current</li><li><b>Permissions:</b> let each assistant read only what it should</li><li><b>Context budget:</b> choose what fits in a limited model window</li></ul></section><section class="scene reveal" id="role"><p class="kicker">03 · My role</p><h2>My role and engineering decisions</h2><ul class="ticks"><li>The vision and architectural direction</li><li>Requirements and engineering decisions</li><li>Coordination of development work</li><li>Acceptance reviews: what gets in and what goes back</li></ul><p>I use an AI-assisted engineering workflow. I set the requirements and architectural direction, coding assistants help produce implementation, and changes go through acceptance review before they count.</p></section><section class="scene reveal" id="status"><p class="kicker">04 · Status</p><h2>Demonstration and development status</h2><p>Actively in development since December 2026. The source is private while I prepare a public showcase with architecture notes and demonstrations. Capability and test results will be added once they are verified.</p></section></div></div>
+<section class="contact" id="contact"><div class="wrap">
+  <p class="kicker">Summer 2027 internships · Willing to relocate · Florida and remote welcome</p>
+  <h2>Get in <em>touch.</em></h2>
+  <div class="row"><a class="btn solid" href="mailto:oc866988@ucf.edu">Email me</a><a class="btn" href="https://www.linkedin.com/in/octavio-r/">LinkedIn</a><a class="btn" href="https://github.com/Octogonn">GitHub</a><a class="btn" href="Octavio_Russo_Resume.pdf">Résumé (PDF)</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Octavio Russo</span><span>Orlando, Florida</span></div></footer>
+<script src="main.js"></script>
+</body>
+</html>

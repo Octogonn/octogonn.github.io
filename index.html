@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Octavio Russo · Software Engineering, AI Systems, Cybersecurity</title>
+<meta name="description" content="Computer science student at the University of Central Florida developing BernardOS, seeking Summer 2027 technical internships.">
+<meta property="og:title" content="Octavio Russo · Software Engineering, AI Systems, Cybersecurity">
+<meta property="og:description" content="Computer science student at the University of Central Florida developing BernardOS, seeking Summer 2027 technical internships.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://octogonn.github.io/">
+<meta property="og:site_name" content="Octavio Russo">
+<meta property="og:image" content="https://octogonn.github.io/social-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Octavio Russo: Software Engineering, AI Systems, Cybersecurity">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://octogonn.github.io/">
+<meta name="theme-color" content="#12100e">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="index.html">Octavio Russo</a>
+  <button class="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav aria-label="Main"><ul id="links"><li><a href="#work">Work</a></li><li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li><li><a class="res" href="Octavio_Russo_Resume.pdf">Résumé</a></li></ul></nav>
+</div><span class="progress" aria-hidden="true"></span></header>
+<main id="main">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Software Engineering · AI Systems · Cybersecurity</p>
+      <h1 class="title-in">Octavio <em>Russo</em></h1>
+      <p class="lede">I’m a computer science student at the University of Central Florida, interested in software engineering, artificial intelligence and cybersecurity. I’m currently developing BernardOS, a personal AI operating system.</p>
+      <p class="seeking">Seeking paid Summer 2027 internships in software, backend, AI and cybersecurity. Willing to relocate, with a preference for in-person roles outside Florida; also open to Florida and remote.</p>
+      <div class="row"><a class="btn solid" href="#work">See the work</a><a class="btn" href="Octavio_Russo_Resume.pdf">Résumé (PDF)</a></div>
+      <p class="links"><a href="https://github.com/Octogonn">GitHub</a><a href="https://www.linkedin.com/in/octavio-r/">LinkedIn</a><a href="mailto:oc866988@ucf.edu">Email</a></p>
+    </div>
+    <dl class="glance" data-depth="0.05">
+      <div><dt>Studying</dt><dd>B.S. Computer Science, UCF<small>Expected December 2028</small></dd></div>
+      <div><dt>Building</dt><dd>BernardOS<small>Flagship project, in development</small></dd></div>
+      <div><dt>U.S. Army Reserve</dt><dd>Specialist (E-4) &amp; Squad Leader</dd></div>
+      <div><dt>Based in</dt><dd>Orlando, Florida<small>Willing to relocate · English and Spanish</small></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="work"><div class="wrap">
+  <div class="head reveal"><div><p class="kicker">Projects</p><h2>Selected <em>work</em></h2></div><p>BernardOS, my own project, and SENSE, a team project.</p></div>
+
+  <article class="poster reveal">
+    <div><p class="kicker">Flagship · actively in development</p><h3>BernardOS</h3>
+      <p>A local-first personal AI operating system: an application-level platform designed to coordinate assistants, memory and workflows.</p>
+      <ul><li>Creator: architecture and requirements</li><li>Engineering decisions and development coordination</li><li>Acceptance reviews before changes land</li></ul>
+      <a class="btn solid" href="bernardos.html">Open the case study</a></div>
+    <div class="stage"><div class="layers" data-pick="home-layer" role="group" aria-label="BernardOS design layers"><button class="layer" aria-pressed="false" data-title="Interface" data-text="The surface for asking, reviewing and approving. Demonstration to come.">Interface<span>where I work with it</span></button><button class="layer" aria-pressed="false" data-title="Specialized assistants" data-text="Separate assistants with their own responsibilities, so one prompt does not have to do everything.">Specialized assistants<span>focused roles</span></button><button class="layer" aria-pressed="false" data-title="Coordinated workflows" data-text="Work is broken into steps, handed between assistants and reviewed before it is accepted.">Coordinated workflows<span>multi-step work</span></button><button class="layer" aria-pressed="true" data-title="Persistent memory" data-text="What matters is kept between sessions and retrieved when it is relevant.">Persistent memory<span>context over time</span></button><button class="layer" aria-pressed="false" data-title="Local-first foundation" data-text="Designed to run from my own computer first, with data kept close.">Local-first foundation<span>my machine, my data</span></button></div><div class="readout" id="home-layer" aria-live="polite"><b>Persistent memory</b><p>What matters is kept between sessions and retrieved when it is relevant.</p></div><p class="note">Design diagram, not a verified implementation. Select a layer.</p></div>
+  </article>
+
+  <article class="poster reveal">
+    <div><p class="kicker">Team of six · Feb–Apr 2026</p><h3>SENSE</h3>
+      <p>Detects weapons in video and alerts a live dashboard.</p>
+      <ul><li>First incident API in FastAPI, with Pydantic schemas</li><li>Server-Sent Events endpoint for live alerts</li><li>First image upload endpoint, accepting declared JPEG and PNG MIME types</li></ul>
+      <a class="btn solid" href="sense.html">Open the case study</a></div>
+    <div class="stage"><ol class="flow compact"><li><span class="node" style="display:flex;align-items:center;justify-content:center;text-align:center">Camera</span></li><li><span class="node" style="display:flex;align-items:center;justify-content:center;text-align:center">YOLO detector</span></li><li><span class="node" style="display:flex;align-items:center;justify-content:center;text-align:center">Risk engine</span></li><li><span class="node mine" style="display:flex;align-items:center;justify-content:center;text-align:center">Incident API</span></li><li><span class="node mine" style="display:flex;align-items:center;justify-content:center;text-align:center">Alert stream</span></li><li><span class="node" style="display:flex;align-items:center;justify-content:center;text-align:center">Dashboard</span></li></ol><div class="legend"><span><i class="mine"></i>Parts I wrote the first version of</span><span><i></i>Built by teammates</span></div></div>
+  </article>
+</div></section>
+
+<section class="skills" id="skills"><div class="wrap">
+  <div class="head reveal"><div><p class="kicker">Toolkit</p><h2>Technical skills</h2></div></div>
+  <dl class="glance reveal">
+    <div><dt>Languages</dt><dd>Python, Java, C</dd></div>
+    <div><dt>Backend</dt><dd>FastAPI, Pydantic</dd></div>
+    <div><dt>APIs</dt><dd>REST APIs, Server-Sent Events</dd></div>
+    <div><dt>Tools</dt><dd>Git, GitHub</dd></div>
+  </dl>
+</div></section>
+
+<section class="about" id="about"><div class="wrap">
+  <div class="cols reveal">
+    <div><h2>About <em>me.</em></h2></div>
+    <div><p class="big">I’m studying computer science at the University of Central Florida, where I’ve passed the Computer Science Foundation Exam.</p>
+      <p>I’m interested in software engineering, artificial intelligence and cybersecurity.</p>
+      <p>I also serve in the U.S. Army Reserve as a Specialist (E-4) and squad leader.</p>
+      <p>Outside of engineering, my interests include technology, cinema, fitness, hockey and Brazilian jiu-jitsu.</p></div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <div class="head reveal"><div><p class="kicker">Service, work and study</p><h2>Experience</h2></div></div>
+  <article class="credit reveal"><p class="when">JUL 2023 – PRESENT</p><div><h3>U.S. Army Reserve</h3><p class="role">Specialist (E-4) &amp; Squad Leader · 74D CBRN Specialist</p></div>
+    <p>Lead a squad of five soldiers during training and assigned tasks. Operate and maintain chemical detection and protective equipment under strict safety procedures.</p></article>
+  <article class="credit reveal"><p class="when">FEB 2026 – PRESENT</p><div><h3>UCF Police Department</h3><p class="role">Office Assistant, Fleet</p></div>
+    <p>Support logistics and operations for a fleet of approximately 55–75 vehicles: records, inventory, and getting vehicles to service and ready for use.</p></article>
+  <article class="credit reveal"><p class="when">JAN 2025 – DEC 2028</p><div><h3>University of Central Florida</h3><p class="role">B.S. Computer Science · GPA 3.53/4.00</p></div>
+    <p>Computer Science Foundation Exam passed. Coursework includes data structures and algorithms (Computer Science I and II), Object-Oriented Programming, Security in Computing and Discrete Structures.</p></article>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <p class="kicker">Summer 2027 internships · Willing to relocate · Florida and remote welcome</p>
+  <h2>Get in <em>touch.</em></h2>
+  <div class="row"><a class="btn solid" href="mailto:oc866988@ucf.edu">Email me</a><a class="btn" href="https://www.linkedin.com/in/octavio-r/">LinkedIn</a><a class="btn" href="https://github.com/Octogonn">GitHub</a><a class="btn" href="Octavio_Russo_Resume.pdf">Résumé (PDF)</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Octavio Russo</span><span>Orlando, Florida</span></div></footer>
+<script src="main.js"></script>
+</body>
+</html>
